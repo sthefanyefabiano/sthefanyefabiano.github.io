@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]> <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]> <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Lista de Presentes | Sthefany &amp; Fabiano</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lista de presentes de casamento de Sthefany e Fabiano.">
+<meta name="theme-color" content="#263b50">
+<link href="https://fonts.googleapis.com/css?family=Work+Sans:400,300,600,400italic,700" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Sacramento" rel="stylesheet">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/icomoon.css">
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/magnific-popup.css">
+<link rel="stylesheet" href="css/owl.carousel.min.css">
+<link rel="stylesheet" href="css/owl.theme.default.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/modernizr-2.6.2.min.js"></script>
+<style>
+:root{--wishlist-blue:#263b50;--wishlist-blue-dark:#1c2d3e;--wishlist-pink:#F14E95;--wishlist-bg:#f5f6f7;--wishlist-text:#59636d}
+body{background:var(--wishlist-bg)}
+#fh5co-header.wishlist-cover{height:410px;min-height:0;background-image:url('images/img_bg_1.jpg');}
+#fh5co-header.wishlist-cover .display-t{height:410px}
+#fh5co-header.wishlist-cover h1{font-size:70px}
+#fh5co-header.wishlist-cover h2{font-size:20px}
+.wishlist-intro{padding:5em 0 2.5em}
+.wishlist-intro .fh5co-heading p{max-width:700px;margin:18px auto 0;line-height:1.8}
+.wishlist-controls{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:8px 0 28px}
+.wishlist-search{position:relative;flex:1 1 280px}
+.wishlist-search input,.wishlist-sort select{width:100%;height:46px;border:1px solid #dce1e5;border-radius:3px;background:#fff;padding:0 14px;font-family:'Work Sans',Arial,sans-serif;color:#59636d;box-shadow:none}
+.wishlist-sort{flex:0 1 230px}
+.wishlist-count{font-size:13px;color:#92999f;margin:0 0 16px}
+.wishlist-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;padding-bottom:5em}
+.wishlist-card{background:#fff;border:1px solid #e9ecef;box-shadow:0 4px 18px rgba(38,59,80,.07);display:flex;flex-direction:column;min-width:0;transition:transform .2s,box-shadow .2s}
+.wishlist-card:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(38,59,80,.13)}
+.wishlist-photo{height:235px;background:#edf0f2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.wishlist-photo img{width:100%;height:100%;object-fit:contain;padding:12px}
+.wishlist-card-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.wishlist-card h3{font-family:'Work Sans',Arial,sans-serif;font-size:17px;font-weight:500;line-height:1.45;color:var(--wishlist-blue);margin:0 0 13px;min-height:48px}
+.wishlist-price{font-size:21px;font-weight:600;color:var(--wishlist-blue);margin:auto 0 17px}
+.wishlist-gift-btn{border:0;border-radius:3px;background:var(--wishlist-pink);color:#fff;padding:12px 18px;font-family:'Work Sans',Arial,sans-serif;font-weight:600;letter-spacing:.5px;text-transform:uppercase;font-size:12px;transition:background .2s}
+.wishlist-gift-btn:hover,.wishlist-gift-btn:focus{background:#d94383;color:#fff;outline:0}
+.wishlist-empty{grid-column:1/-1;text-align:center;padding:45px 15px;color:#7d8790;background:#fff}
+.wishlist-error{display:none;margin:20px 0 35px;padding:20px;background:#fff4f4;border-left:3px solid #d9534f;color:#8a4545;line-height:1.7}
+.wishlist-footer-note{color:#9aa1a7;font-size:13px}
+.wishlist-modal{display:none;position:fixed;z-index:99999;inset:0;background:rgba(20,32,44,.78);padding:20px;align-items:center;justify-content:center}
+.wishlist-modal.is-open{display:flex}
+.wishlist-modal-box{width:min(100%,490px);max-height:92vh;overflow:auto;background:#fff;padding:30px 30px 25px;position:relative;text-align:center;box-shadow:0 12px 45px rgba(0,0,0,.25)}
+.wishlist-modal-close{position:absolute;right:14px;top:7px;background:none;border:0;font-size:30px;color:#7c858c}
+.wishlist-modal-box h2{font-family:'Sacramento',cursive;font-size:42px;color:var(--wishlist-blue);margin:6px 20px}
+.wishlist-modal-box .modal-product{color:#59636d;font-size:15px;margin:0 0 5px}
+.wishlist-modal-price{font-size:23px;font-weight:600;color:var(--wishlist-blue)}
+.wishlist-qr{display:block;width:230px;height:230px;object-fit:contain;margin:12px auto;background:#fff}
+.wishlist-pix-code{background:#f1f3f5;padding:13px;text-align:left;word-break:break-all;font-size:11px;line-height:1.6;color:#48535e;max-height:105px;overflow:auto}
+.wishlist-copy{width:100%;margin-top:12px;background:var(--wishlist-pink);border:0;color:white;padding:13px;border-radius:3px;font-weight:600;text-transform:uppercase;font-size:12px;letter-spacing:.5px}
+.wishlist-copy:hover{background:#d94383}
+.wishlist-payment-note{font-size:11px;color:#92999f;margin:13px 0 0}
+@media(max-width:991px){.wishlist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wishlist-photo{height:220px}}
+@media(max-width:600px){#fh5co-header.wishlist-cover,#fh5co-header.wishlist-cover .display-t{height:330px}#fh5co-header.wishlist-cover h1{font-size:52px}.wishlist-intro{padding:3.5em 0 1.5em}.wishlist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:3em}.wishlist-photo{height:155px}.wishlist-card-body{padding:13px}.wishlist-card h3{font-size:14px;min-height:58px}.wishlist-price{font-size:17px}.wishlist-gift-btn{padding:10px 8px;font-size:10px}.wishlist-sort{flex:1 1 170px}.wishlist-modal-box{padding:26px 18px 20px}}
+@media(max-width:360px){.wishlist-grid{grid-template-columns:1fr}.wishlist-photo{height:220px}}
+</style>
+</head>
+<body>
+<div class="fh5co-loader"></div>
+<div id="page">
+<nav class="fh5co-nav" role="navigation">
+ <div class="container"><div class="row">
+  <div class="col-xs-5"><div id="fh5co-logo"><a href="index.html">Sthefany <strong>&amp;</strong> Fabiano</a></div></div>
+  <div class="col-xs-7 text-right menu-1"><ul>
+   <li><a href="index.html">Início</a></li>
+   <li class="active"><a href="wishlist.html">Lista de presentes</a></li>
+  </ul></div>
+ </div></div>
+</nav>
+
+<header id="fh5co-header" class="fh5co-cover wishlist-cover" role="banner" data-stellar-background-ratio="0.5">
+ <div class="overlay"></div><div class="container"><div class="row"><div class="col-md-8 col-md-offset-2 text-center">
+  <div class="display-t"><div class="display-tc animate-box" data-animate-effect="fadeIn">
+   <h1>Sthefany &amp; Fabiano</h1><h2>Um presente para o nosso lar</h2>
+   <p><a href="#lista-presentes" class="btn btn-default btn-sm">Ver lista de presentes</a></p>
+  </div></div>
+ </div></div></div>
+</header>
+
+<section id="lista-presentes" class="wishlist-intro">
+ <div class="container">
+  <div class="row"><div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
+   <span>Com carinho, para quem faz parte da nossa história</span>
+   <h2>Nossa lista de presentes</h2>
+   <p>Nosso lar já está montado! Se você quiser nos presentear, escolha um item da nossa lista e contribua com o valor correspondente via PIX. Cada gesto de carinho fará parte da nossa história. Muito obrigado por celebrar esse momento com a gente!</p>
+  </div></div>
+  <div class="row"><div class="col-md-10 col-md-offset-1">
+   <div class="wishlist-controls">
+    <div class="wishlist-search"><input id="wishlist-search" type="search" placeholder="Buscar um presente..." aria-label="Buscar presente"></div>
+    <div class="wishlist-sort"><select id="wishlist-sort" aria-label="Ordenar por preço">
+     <option value="original">Ordenar por preço</option><option value="asc">Menor preço primeiro</option><option value="desc">Maior preço primeiro</option>
+    </select></div>
+   </div>
+   <p class="wishlist-count" id="wishlist-count">Carregando presentes...</p>
+   <div class="wishlist-error" id="wishlist-error"></div>
+   <div class="wishlist-grid" id="wishlist-grid"></div>
+  </div></div>
+ </div>
+</section>
+
+<footer id="fh5co-footer" role="contentinfo"><div class="container"><div class="row copyright">
+ <div class="col-md-12 text-center">
+  <p><small class="block">Com carinho, Sthefany &amp; Fabiano <span aria-hidden="true">♡</span></small>
+  <small class="block wishlist-footer-note">Feito para compartilhar a alegria do nosso casamento.</small></p>
+ </div>
+</div></div></footer>
+</div>
+<div class="gototop js-top"><a href="#" class="js-gotop"><i class="icon-arrow-up"></i></a></div>
+
+<div class="wishlist-modal" id="wishlist-modal" role="dialog" aria-modal="true" aria-labelledby="wishlist-modal-title">
+ <div class="wishlist-modal-box">
+  <button class="wishlist-modal-close" id="wishlist-modal-close" aria-label="Fechar">&times;</button>
+  <h2 id="wishlist-modal-title">Um presente especial</h2>
+  <p class="modal-product" id="wishlist-modal-product"></p>
+  <div class="wishlist-modal-price" id="wishlist-modal-price"></div>
+  <p>Leia o QR Code com o aplicativo do seu banco:</p>
+  <img class="wishlist-qr" id="wishlist-modal-qr" alt="QR Code para pagamento PIX">
+  <p>Ou use o código PIX Copia e Cola:</p>
+  <div class="wishlist-pix-code" id="wishlist-modal-code">Carregando código PIX...</div>
+  <button class="wishlist-copy" id="wishlist-copy">Copiar código PIX</button>
+  <p class="wishlist-payment-note">Antes de confirmar, confira os dados do recebedor e o valor no aplicativo do seu banco.</p>
+ </div>
+</div>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.countTo.js"></script>
+<script src="js/jquery.stellar.min.js"></script>
+<script src="js/jquery.magnific-popup.min.js"></script>
+<script src="js/magnific-popup-options.js"></script>
+<script src="js/main.js"></script>
+<script>
+(function(){
+ 'use strict';
+ const grid=document.getElementById('wishlist-grid');
+ const search=document.getElementById('wishlist-search');
+ const sort=document.getElementById('wishlist-sort');
+ const count=document.getElementById('wishlist-count');
+ const error=document.getElementById('wishlist-error');
+ const modal=document.getElementById('wishlist-modal');
+ let products=[];
+ let currentPix='';
+
+ function money(value){return Number(value).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});}
+ function cleanLines(text){return text.replace(/^\uFEFF/,'').split(/\r?\n/).map(line=>line.trim());}
+ function showError(message){error.textContent=message;error.style.display='block';}
+
+ async function loadProducts(){
+  try{
+   const [namesResponse,pricesResponse]=await Promise.all([fetch('nomes.txt'),fetch('precos.txt')]);
+   if(!namesResponse.ok||!pricesResponse.ok)throw new Error('Não encontrei nomes.txt e/ou precos.txt na pasta principal do site.');
+   const [namesText,pricesText]=await Promise.all([namesResponse.text(),pricesResponse.text()]);
+   const names=cleanLines(namesText),prices=cleanLines(pricesText);
+   const total=Math.max(names.length,prices.length);
+   for(let i=0;i<total;i++){
+    const name=names[i]||'',rawPrice=prices[i]||'';
+    if(!name&&!rawPrice)continue;
+    if(!name||!rawPrice){console.warn('Linha sem nome ou preço:',i+1);continue;}
+    const normalized=rawPrice.replace(/R\$\s?/i,'').replace(/\s/g,'').replace(/\./g,'').replace(',','.');
+    const price=Number(normalized);
+    if(!Number.isFinite(price)||price<=0){console.warn('Preço inválido na linha',i+1,rawPrice);continue;}
+    const id=i+1;
+    products.push({id,name,price,image:'produtos/'+id+'.webp',qr:'pagamento/'+id+'.png',pix:'pagamento/'+id+'.txt'});
+   }
+   if(!products.length){showError('Não há produtos válidos. Confira se nomes.txt e precos.txt têm um item por linha e estão na mesma ordem das imagens e dos arquivos PIX.');count.textContent='Nenhum presente disponível';return;}
+   render();
+  }catch(err){
+   count.textContent='Não foi possível carregar a lista.';
+   showError(err.message+' Coloque os dois arquivos TXT na raiz do projeto, ao lado de index.html. Para testar localmente, use a extensão Live Server do VS Code ou publique no GitHub Pages.');
+  }
+ }
+ function render(){
+  const term=search.value.trim().toLocaleLowerCase('pt-BR');
+  let list=products.filter(p=>p.name.toLocaleLowerCase('pt-BR').includes(term));
+  if(sort.value==='asc')list.sort((a,b)=>a.price-b.price);
+  if(sort.value==='desc')list.sort((a,b)=>b.price-a.price);
+  count.textContent=list.length+' '+(list.length===1?'presente encontrado':'presentes encontrados');
+  grid.replaceChildren();
+  if(!list.length){const empty=document.createElement('div');empty.className='wishlist-empty';empty.textContent='Não encontramos presentes com esse nome.';grid.appendChild(empty);return;}
+  list.forEach(p=>{
+   const card=document.createElement('article');card.className='wishlist-card';
+   const photo=document.createElement('div');photo.className='wishlist-photo';
+   const img=document.createElement('img');img.src=p.image;img.alt=p.name;img.loading='lazy';
+   img.onerror=()=>{photo.textContent='Imagem não encontrada: '+p.image;};
+   photo.appendChild(img);
+   const body=document.createElement('div');body.className='wishlist-card-body';
+   const title=document.createElement('h3');title.textContent=p.name;
+   const price=document.createElement('div');price.className='wishlist-price';price.textContent=money(p.price);
+   const button=document.createElement('button');button.className='wishlist-gift-btn';button.type='button';button.textContent='Presentear';
+   button.addEventListener('click',()=>openPayment(p));
+   body.append(title,price,button);card.append(photo,body);grid.appendChild(card);
+  });
+ }
+ async function openPayment(p){
+  currentPix='';
+  document.getElementById('wishlist-modal-product').textContent=p.name;
+  document.getElementById('wishlist-modal-price').textContent=money(p.price);
+  const qr=document.getElementById('wishlist-modal-qr');qr.src=p.qr;qr.alt='QR Code PIX de '+p.name;
+  document.getElementById('wishlist-modal-code').textContent='Carregando código PIX...';
+  document.getElementById('wishlist-copy').textContent='Copiar código PIX';
+  modal.classList.add('is-open');document.body.style.overflow='hidden';
+  try{
+   const response=await fetch(p.pix);
+   if(!response.ok)throw new Error('Arquivo PIX não encontrado.');
+   currentPix=(await response.text()).trim();
+   if(!currentPix)throw new Error('O arquivo PIX está vazio.');
+   document.getElementById('wishlist-modal-code').textContent=currentPix;
+  }catch(e){document.getElementById('wishlist-modal-code').textContent='Não foi possível carregar o código PIX. Confira se existe '+p.pix+'.';}
+ }
+ function closePayment(){modal.classList.remove('is-open');document.body.style.overflow='';}
+ document.getElementById('wishlist-modal-close').addEventListener('click',closePayment);
+ modal.addEventListener('click',e=>{if(e.target===modal)closePayment();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closePayment();});
+ document.getElementById('wishlist-copy').addEventListener('click',async()=>{
+  if(!currentPix)return;
+  try{await navigator.clipboard.writeText(currentPix);const button=document.getElementById('wishlist-copy');button.textContent='Código copiado!';}
+  catch(e){const range=document.createRange(),node=document.getElementById('wishlist-modal-code');range.selectNodeContents(node);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);document.getElementById('wishlist-copy').textContent='Selecione o código para copiar';}
+ });
+ search.addEventListener('input',render);sort.addEventListener('change',render);
+ loadProducts();
+})();
+</script>
+</body>
+</html>
