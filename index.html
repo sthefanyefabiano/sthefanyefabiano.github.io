@@ -609,22 +609,18 @@
 	<script src="js/main.js"></script>
 
 	<script>
-    var d = new Date(new Date().getTime() + 200 * 120 * 120 * 2000);
+    var weddingDate = {
+        year: 2027,
+        month: 4,
+        day: 17,
+        enableUtc: false
+    };
 
     // default example
-    simplyCountdown('.simply-countdown-one', {
-        year: d.getFullYear(),
-        month: d.getMonth() + 1,
-        day: d.getDate()
-    });
+    simplyCountdown('.simply-countdown-one', weddingDate);
 
     //jQuery example
-    $('#simply-countdown-losange').simplyCountdown({
-        year: d.getFullYear(),
-        month: d.getMonth() + 1,
-        day: d.getDate(),
-        enableUtc: false
-    });
+    $('#simply-countdown-losange').simplyCountdown(weddingDate);
 </script>
 
 	</body>
