@@ -534,16 +534,17 @@
 			</div>
 			<div>
 				<div class="col-md-10 col-md-offset-1">
-					<form class="form-inline">
+					<form class="form-inline" id="form-presenca">
 						<div class="col-md-4 col-sm-4">
 							<div class="form-group">
 								<label for="name" class="sr-only">Name</label>
-								<input type="name" class="form-control" id="name" placeholder="Nome completo">
+								<input type="name" class="form-control" id="name" placeholder="Nome completo" name="entry.1246561347" required>
 							</div>
 						</div>
 						<div class="col-md-4 col-sm-4">
 							<button type="submit" class="btn btn-default btn-block">Eu vou!</button>
 						</div>
+						<p id="mensagem-sucesso" style="display: none; color: green; margin-top: 10px;">Obrigado por confirmar sua presença!</p>
 					</form>
 				</div>
 			</div>
@@ -577,6 +578,31 @@
 	<div class="gototop js-top">
 		<a href="#" class="js-gotop"><i class="icon-arrow-up"></i></a>
 	</div>
+
+<script>
+  const form = document.getElementById('form-presenca');
+  const msgSucesso = document.getElementById('mensagem-sucesso');
+
+  // Substitua pela URL do seu formulário terminada em /formResponse
+  const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScHGDj_TbPdggXeZq4FbONXII2SiIVAn4mxF4wLu4NCs-vzrg/formResponse';
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault(); // Evita que a página recarregue
+
+    const formData = new FormData(form);
+
+    fetch(GOOGLE_FORM_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      body: formData
+    }).then(() => {
+      form.reset(); // Limpa os campos
+      msgSucesso.style.display = 'block'; // Mostra aviso de sucesso
+    }).catch((erro) => {
+      alert('Erro ao enviar. Tente novamente.');
+    });
+  });
+</script>
 	
 	<!-- jQuery -->
 	<script src="js/jquery.min.js"></script>
