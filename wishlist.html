@@ -23,8 +23,8 @@
 <style>
 :root{--wishlist-blue:#263b50;--wishlist-blue-dark:#1c2d3e;--wishlist-pink:#F14E95;--wishlist-bg:#f5f6f7;--wishlist-text:#59636d}
 body{background:var(--wishlist-bg)}
-#fh5co-header.wishlist-cover{height:410px;min-height:0;background-image:url('images/img_bg_1.jpg');}
-#fh5co-header.wishlist-cover .display-t{height:410px}
+#fh5co-header.wishlist-cover{height:350px;min-height:0;background-image:url('images/img_bg_1.jpg');}
+#fh5co-header.wishlist-cover .display-t,#fh5co-header.wishlist-cover .display-tc{height:350px}
 #fh5co-header.wishlist-cover h1{font-size:70px}
 #fh5co-header.wishlist-cover h2{font-size:20px}
 .wishlist-intro{padding:5em 0 2.5em}
@@ -60,7 +60,7 @@ body{background:var(--wishlist-bg)}
 .wishlist-copy:hover{background:#d94383}
 .wishlist-payment-note{font-size:11px;color:#92999f;margin:13px 0 0}
 @media(max-width:991px){.wishlist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wishlist-photo{height:220px}}
-@media(max-width:600px){#fh5co-header.wishlist-cover,#fh5co-header.wishlist-cover .display-t{height:330px}#fh5co-header.wishlist-cover h1{font-size:52px}.wishlist-intro{padding:3.5em 0 1.5em}.wishlist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:3em}.wishlist-photo{height:155px}.wishlist-card-body{padding:13px}.wishlist-card h3{font-size:14px;min-height:58px}.wishlist-price{font-size:17px}.wishlist-gift-btn{padding:10px 8px;font-size:10px}.wishlist-sort{flex:1 1 170px}.wishlist-modal-box{padding:26px 18px 20px}}
+@media(max-width:600px){#fh5co-header.wishlist-cover,#fh5co-header.wishlist-cover .display-t,#fh5co-header.wishlist-cover .display-tc{height:280px}#fh5co-header.wishlist-cover h1{font-size:52px}.wishlist-intro{padding:3.5em 0 1.5em}.wishlist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:3em}.wishlist-photo{height:155px}.wishlist-card-body{padding:13px}.wishlist-card h3{font-size:14px;min-height:58px}.wishlist-price{font-size:17px}.wishlist-gift-btn{padding:10px 8px;font-size:10px}.wishlist-sort{flex:1 1 170px}.wishlist-modal-box{padding:26px 18px 20px}}
 @media(max-width:360px){.wishlist-grid{grid-template-columns:1fr}.wishlist-photo{height:220px}}
 </style>
 </head>
@@ -103,14 +103,14 @@ body{background:var(--wishlist-bg)}
 		</div>
 	</nav>
 
-<header id="fh5co-header" class="fh5co-cover fh5co-cover-sm" role="banner" style="background-image:url(images/img_bg_1.jpg);">
+<header id="fh5co-header" class="fh5co-cover fh5co-cover-sm wishlist-cover" role="banner" style="background-image:url(images/img_bg_1.jpg);">
 		<div class="overlay"></div>
 		<div class="fh5co-container">
 			<div class="row">
 				<div class="col-md-8 col-md-offset-2 text-center">
 					<div class="display-t">
 						<div class="display-tc animate-box" data-animate-effect="fadeIn">
-							<h1>Sthefany <strong>&amp;</strong> Fabiano</h1>
+							<h1>Sthéfany &amp; Fabiano</h1>
                         </div>
 					</div>
 				</div>
@@ -118,7 +118,7 @@ body{background:var(--wishlist-bg)}
 		</div>
 	</header>
 
-<section id="lista-presentes" class="wishlist-intro">
+<section id="lista-presentes" class="wishlist-intro animate-box" data-animate-effect="fadeIn">
  <div class="container">
   <div class="row"><div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
    <span>Com carinho, para quem faz parte da nossa história</span>
