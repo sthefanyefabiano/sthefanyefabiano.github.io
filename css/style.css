@@ -319,6 +319,14 @@ h1, h2, h3, h4, h5, h6, figure {
   .fh5co-cover {
     height: 600px;
   }
+  #fh5co-header.index-header {
+    background-position: 40% center;
+  }
+}
+@media screen and (max-width: 480px) {
+  #fh5co-header.index-header {
+    background-position: 32% center;
+  }
 }
 .fh5co-cover .display-t,
 .fh5co-cover .display-tc {
