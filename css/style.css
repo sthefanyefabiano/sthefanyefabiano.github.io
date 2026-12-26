@@ -1436,6 +1436,13 @@ form label {
   margin-bottom: 0;
 }
 
+@media screen and (min-width: 992px) {
+  #fh5co-started .form-inline {
+    display: flex;
+    justify-content: center;
+  }
+}
+
 @media screen and (max-width: 768px) {
   #fh5co-footer .copyright .pull-left,
   #fh5co-footer .copyright .pull-right {
