@@ -320,12 +320,12 @@ h1, h2, h3, h4, h5, h6, figure {
     height: 600px;
   }
   #fh5co-header.index-header {
-    background-position: 40% center;
+    background-position: 70% center !important;
   }
 }
 @media screen and (max-width: 480px) {
   #fh5co-header.index-header {
-    background-position: 32% center;
+    background-position: 72% center !important;
   }
 }
 .fh5co-cover .display-t,
