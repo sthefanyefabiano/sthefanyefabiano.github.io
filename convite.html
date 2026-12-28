@@ -1,0 +1,925 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sthéfany & Fabiano | Nosso Convite</title>
+
+<!-- STPAGEFLIP -->
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+
+<!-- FONTES -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --cream: #f8f4ef;
+    --rose: #b68b87;
+    --gold: #c7aa82;
+    --ink: #514943;
+    --green: #788477;
+    --site-pink: #F14E95;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background: var(--cream);
+    color: var(--ink);
+}
+
+/* FUNDO */
+
+.invitation {
+    width: 100%;
+    height: 100dvh;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #fffdfb 0%,
+            #f8f4ef 75%
+        );
+}
+
+/* DECORAÇÃO */
+
+.background-decoration {
+    position: absolute;
+    inset: 0;
+
+    background:
+        url("images/folhagens.jpg")
+        center center / cover no-repeat;
+
+    opacity: .09;
+    pointer-events: none;
+}
+
+/* CABEÇALHO */
+
+.top-label {
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 20;
+
+    font-family: "Work Sans", Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+
+    color: var(--site-pink);
+    white-space: nowrap;
+}
+
+/* BOOK */
+
+.book-area {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 55px 35px 70px;
+}
+
+#flipbook {
+    width: 100%;
+    max-width: 1200px;
+    height: 100%;
+    max-height: 850px;
+
+    margin: auto;
+}
+
+/* PÁGINAS */
+
+.page {
+    background: #fffdf9;
+    overflow: hidden;
+
+    border: 1px solid #eee5dc;
+}
+
+.page-content {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 50px 35px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.page-content h1,
+.page-content h2 {
+    font-weight: 300;
+    line-height: 1.1;
+}
+
+.page-content h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.page-content p {
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    color: var(--rose);
+    font-size: 42px;
+}
+
+.eyebrow {
+    font-size: 11px !important;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--rose);
+}
+
+.divider {
+    width: 60px;
+    height: 1px;
+
+    background: var(--gold);
+
+    margin: 25px auto;
+}
+
+.page-number {
+    position: absolute;
+    bottom: 22px;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    color: #b8aaa0;
+}
+
+/* CAPA */
+
+.cover {
+    background:
+        linear-gradient(
+            rgba(30,25,22,.15),
+            rgba(30,25,22,.40)
+        ),
+        url("images/capa.jpg")
+        center / cover no-repeat;
+
+    color: white;
+}
+
+.cover .page-content {
+    border: 1px solid rgba(255,255,255,.7);
+    width: calc(100% - 24px);
+    height: calc(100% - 24px);
+
+    margin: 12px;
+}
+
+.cover h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 58px;
+    font-weight: 400;
+}
+
+.cover p {
+    letter-spacing: 3px;
+    font-size: 17px;
+}
+
+.cover .divider {
+    background: rgba(255,255,255,.7);
+}
+
+/* FOTO */
+
+.full-photo {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.photo-page {
+    position: relative;
+    overflow: hidden;
+}
+
+.photo-caption {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 40px;
+
+    color: white;
+    z-index: 2;
+
+    text-align: center;
+}
+
+.photo-caption h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.photo-caption p {
+    font-size: 15px;
+    letter-spacing: 3px;
+}
+
+/* DETALHES */
+
+.date {
+    color: var(--rose);
+    font-size: 32px !important;
+    letter-spacing: 2px;
+}
+
+.location {
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+}
+
+.rsvp {
+    display: inline-block;
+
+    padding: 14px 30px;
+    margin-top: 25px;
+
+    background: var(--green);
+    color: white;
+
+    font-size: 16px;
+    text-decoration: none;
+    letter-spacing: 1px;
+
+    transition: .3s;
+}
+
+.rsvp:hover {
+    background: #596958;
+}
+
+/* CONTROLES */
+
+.bottom-controls {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 30;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.bottom-controls button {
+    border: 0;
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 16px;
+
+    color: var(--rose);
+
+    cursor: pointer;
+}
+
+.bottom-controls button:hover {
+    color: var(--ink);
+}
+
+.counter {
+    font-family: "Work Sans", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--site-pink);
+}
+
+/* INDICAÇÃO */
+
+.drag-hint {
+    position: absolute;
+
+    bottom: 55px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 20;
+
+    font-family: "Work Sans", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    color: var(--site-pink);
+
+    text-align: center;
+    white-space: nowrap;
+
+    pointer-events: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .book-area {
+        padding: 45px 10px 75px;
+    }
+
+    #flipbook {
+        height: auto;
+        max-height: 750px;
+    }
+
+    .top-label {
+        top: 17px;
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .page-content {
+        padding: 30px 22px;
+    }
+
+    .page-content h2 {
+        font-size: 32px;
+    }
+
+    .page-content p {
+        font-size: 18px;
+    }
+
+    .cover h1 {
+        font-size: 44px;
+    }
+
+    .script {
+        font-size: 35px;
+    }
+
+    .date {
+        font-size: 25px !important;
+    }
+
+    .drag-hint {
+        bottom: 58px;
+        font-size: 10px;
+    }
+
+    .bottom-controls {
+        bottom: 20px;
+        gap: 15px;
+    }
+}
+
+@media (min-width: 601px) {
+    .stf__block {
+        overflow: hidden;
+    }
+
+    .stf__item[style*="rotateY"] {
+        left: var(--stf-page-left, 0) !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="invitation">
+
+    <div class="background-decoration"></div>
+
+    <div class="top-label">
+        Nosso convite de casamento
+    </div>
+
+    <div class="book-area">
+
+        <div id="flipbook">
+
+            <!-- CAPA -->
+
+            <div class="page">
+
+                <div class="page-content cover">
+
+                    <p class="eyebrow">
+                        O nosso grande dia
+                    </p>
+
+                    <div class="divider"></div>
+
+                    <h1>
+                        Sthéfany & Fabiano
+                    </h1>
+
+                    <div class="divider"></div>
+
+                    <p>
+                        17 · 04 · 2027
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- PÁGINA 2 -->
+
+            <div class="page">
+
+                <div class="page-content">
+
+                    <p class="script">
+                        Com amor...
+                    </p>
+
+                    <div class="divider"></div>
+
+                    <h2>
+                        Uma nova história começa
+                    </h2>
+
+                    <p>
+                        Duas almas, dois caminhos,
+                        um só destino.
+                    </p>
+
+                    <div class="page-number">
+                        01
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PÁGINA 3 -->
+
+            <div class="page">
+
+                <div class="page-content">
+
+                    <p class="eyebrow">
+                        Nossa história
+                    </p>
+
+                    <h2>
+                        Foi amor
+                    </h2>
+
+                    <div class="divider"></div>
+
+                    <p>
+                        Desde o primeiro encontro,
+                        nossos corações descobriram
+                        que havia algo especial.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Hoje queremos celebrar
+                        esse amor ao lado de
+                        quem faz parte da nossa vida.
+                    </p>
+
+                    <div class="page-number">
+                        02
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PÁGINA 4 -->
+
+            <div class="page photo-page">
+
+                <img
+                    src="images/casal1.jpg"
+                    class="full-photo"
+                    alt="Foto dos noivos">
+
+                <div class="photo-caption">
+
+                    <h2>
+                        Para sempre
+                    </h2>
+
+                    <p>
+                        STHÉFANY & FABIANO
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- PÁGINA 5 -->
+
+            <div class="page">
+
+                <div class="page-content">
+
+                    <p class="eyebrow">
+                        O grande dia
+                    </p>
+
+                    <h2>
+                        Nossa cerimônia
+                    </h2>
+
+                    <div class="divider"></div>
+
+                    <p class="date">
+                        17 Abril 2027
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Às 20 horas
+                    </p>
+
+                    <br>
+
+                    <p class="location">
+                        Santuário Nossa Senhora Aparecida
+                        <br>
+                        Rua Iguatama, 497 - Bom Pastor
+                        <br>
+                        Divinópolis · MG
+                    </p>
+
+                    <div class="page-number">
+                        04
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PÁGINA 6 -->
+
+            <div class="page">
+
+                <div class="page-content">
+
+                    <p class="script">
+                        Depois do sim...
+                    </p>
+
+                    <h2>
+                        Vamos celebrar!
+                    </h2>
+
+                    <div class="divider"></div>
+
+                    <p>
+                        Recepção às 21:30
+                    </p>
+
+                    <br>
+
+                    <p class="location">
+                        Boulevard Hall
+                        <br>
+                        Rua Rio de Janeiro, 2000 - Ipiranga
+                        <br>
+                        Divinópolis · MG
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Será uma alegria
+                        ter você conosco.
+                    </p>
+
+                    <div class="page-number">
+                        05
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PÁGINA 7 -->
+
+            <div class="page photo-page">
+
+                <img
+                    src="images/casal2.jpg"
+                    class="full-photo"
+                    alt="Ensaio dos noivos">
+
+                <div class="photo-caption">
+
+                    <h2>
+                        Nosso amor
+                    </h2>
+
+                    <p>
+                        O MELHOR ESTÁ POR VIR
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- PÁGINA 8 -->
+
+            <div class="page">
+
+                <div class="page-content">
+
+                    <p class="eyebrow">
+                        Você faz parte dessa história
+                    </p>
+
+                    <h2>
+                        Esperamos por você!
+                    </h2>
+
+                    <div class="divider"></div>
+
+                    <p>
+                        Confirme sua presença
+                        e venha celebrar
+                        esse momento conosco.
+                    </p>
+
+                    <a href="index.html#fh5co-started" class="rsvp">
+                        Confirmar presença
+                    </a>
+
+                    <br>
+
+                    <p class="script">
+                        Sthéfany & Fabiano
+                    </p>
+
+                    <div class="page-number">
+                        06
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CONTRACAPA -->
+
+            <div class="page">
+
+                <div class="page-content">
+
+                    <p class="script">
+                        Com carinho
+                    </p>
+
+                    <div class="divider"></div>
+
+                    <h2>
+                        Obrigado por fazer
+                        parte da nossa história.
+                    </h2>
+
+                    <br>
+
+                    <p>
+                        Sthéfany & Fabiano
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FOLHA FINAL PARA MANTER A CONTRACAPA EM DUPLA -->
+
+            <div class="page" data-density="hard" aria-hidden="true"></div>
+
+        </div>
+
+    </div>
+
+    <div class="drag-hint">
+        ARRASTE A PÁGINA PARA FOLHEAR
+    </div>
+
+    <div class="bottom-controls">
+
+        <button id="prev">
+            ←
+        </button>
+
+        <span class="counter" id="counter">
+            CAPA
+        </span>
+
+        <button id="next">
+            →
+        </button>
+
+    </div>
+
+</section>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const bookElement = document.getElementById("flipbook");
+
+    const pageFlip = new St.PageFlip(
+        bookElement,
+        {
+            width: 550,
+            height: 733,
+
+            size: "stretch",
+
+            minWidth: 280,
+            maxWidth: 1200,
+
+            minHeight: 350,
+            maxHeight: 1600,
+
+            maxShadowOpacity: 0.45,
+
+            drawShadow: true,
+            flippingTime: 1000,
+
+            usePortrait: true,
+            showCover: false,
+
+            startPage: 0,
+
+            mobileScrollSupport: false,
+
+            clickEventForward: true,
+
+            useMouseEvents: true,
+
+            showPageCorners: true,
+
+            autoSize: true
+        }
+    );
+
+    const pages = Array.from(
+        document.querySelectorAll(".page")
+    );
+
+    const visiblePages = window.matchMedia(
+        "(max-width: 600px)"
+    ).matches
+        ? pages.filter(function (page) {
+            return !page.hasAttribute("aria-hidden");
+        })
+        : pages;
+
+    pageFlip.loadFromHTML(visiblePages);
+
+    function updatePageLeft() {
+        const block = bookElement.querySelector(
+            ".stf__block"
+        );
+        const page = Array.from(
+            bookElement.querySelectorAll(".stf__item")
+        ).find(function (item) {
+            return getComputedStyle(item).display !== "none";
+        });
+
+        if (!block || !page) {
+            return;
+        }
+
+        const blockRect = block.getBoundingClientRect();
+        const pageRect = page.getBoundingClientRect();
+        block.style.setProperty(
+            "--stf-page-left",
+            (pageRect.left - blockRect.left) + "px"
+        );
+    }
+
+    updatePageLeft();
+    window.addEventListener("resize", function () {
+        window.setTimeout(updatePageLeft, 50);
+    });
+
+    const counter = document.getElementById("counter");
+
+    function updateCounter(index) {
+
+        if (index === 0) {
+            counter.textContent = "CAPA";
+        } else {
+            counter.textContent =
+                "PÁGINA " + (index + 1);
+        }
+
+    }
+
+    pageFlip.on("flip", function (event) {
+        updateCounter(event.data);
+    });
+
+    let mouseDragStart = null;
+
+    bookElement.addEventListener("mousedown", function (event) {
+        if (
+            event.button !== 0 ||
+            window.matchMedia("(max-width: 600px)").matches
+        ) {
+            return;
+        }
+
+        mouseDragStart = event.clientX;
+        event.preventDefault();
+        event.stopPropagation();
+    }, true);
+
+    document.addEventListener("mouseup", function (event) {
+        if (mouseDragStart === null) {
+            return;
+        }
+
+        const distance = mouseDragStart - event.clientX;
+        mouseDragStart = null;
+
+        if (distance > 60) {
+            pageFlip.flipNext();
+        } else if (distance < -60) {
+            pageFlip.flipPrev();
+        }
+    });
+
+    document.getElementById("next")
+        .addEventListener("click", function () {
+            pageFlip.flipNext();
+        });
+
+    document.getElementById("prev")
+        .addEventListener("click", function () {
+            pageFlip.flipPrev();
+        });
+
+});
+
+</script>
+
+</body>
+</html>
