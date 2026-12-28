@@ -59,6 +59,78 @@
 
 	<!-- Modernizr JS -->
 	<script src="js/modernizr-2.6.2.min.js"></script>
+	<style>
+	#fh5co-header.wishlist-cover {
+		height: 350px;
+		min-height: 0;
+	}
+	#fh5co-header.wishlist-cover .display-t,
+	#fh5co-header.wishlist-cover .display-tc {
+		height: 350px;
+	}
+	#fh5co-header.wishlist-cover h1 {
+		font-size: 70px;
+	}
+	@media (min-width: 601px) {
+		#fh5co-header.wishlist-cover {
+			background-position: center 60%;
+		}
+	}
+	@media (max-width: 600px) {
+		#fh5co-header.wishlist-cover,
+		#fh5co-header.wishlist-cover .display-t,
+		#fh5co-header.wishlist-cover .display-tc {
+			height: 280px;
+		}
+		#fh5co-header.wishlist-cover h1 {
+			font-size: 52px;
+		}
+	}
+	#wedding-info {
+		padding: 5em 0;
+	}
+	#wedding-info .event-card {
+		max-width: 700px;
+		margin: 0 auto 30px;
+		padding: 30px;
+		background: #fff;
+		border: 2px solid rgba(0, 0, 0, 0.1);
+		border-radius: 4px;
+	}
+	#wedding-info .event-card h3 {
+		font-size: 20px;
+		border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+		padding-bottom: 20px;
+		text-transform: uppercase;
+		letter-spacing: 2px;
+	}
+	#wedding-info .event-col {
+		width: 50%;
+		float: left;
+		margin-bottom: 30px;
+	}
+	#wedding-info .event-col i {
+		font-size: 20px;
+	}
+	#wedding-info .event-col span {
+		display: block;
+	}
+	#wedding-info .event-card p {
+		margin-bottom: 0;
+	}
+	#wedding-info .event-card .dress-code-image {
+		display: block;
+		width: 100%;
+		max-width: 150px;
+		height: auto;
+		margin: 0 auto;
+	}
+	#wedding-info .event-card::after {
+		content: "";
+		display: table;
+		clear: both;
+	}
+	</style>
 	<!-- FOR IE9 below -->
 	<!--[if lt IE 9]>
 	<script src="js/respond.min.js"></script>
@@ -106,15 +178,14 @@
 		</div>
 	</nav>
 
-	<header id="fh5co-header" class="fh5co-cover fh5co-cover-sm" role="banner" style="background-image:url(images/img_bg_1.jpg);">
+	<header id="fh5co-header" class="fh5co-cover fh5co-cover-sm wishlist-cover" role="banner" style="background-image:url(images/img_bg_1.jpg);">
 		<div class="overlay"></div>
 		<div class="fh5co-container">
 			<div class="row">
 				<div class="col-md-8 col-md-offset-2 text-center">
 					<div class="display-t">
 						<div class="display-tc animate-box" data-animate-effect="fadeIn">
-							<h1>Services</h1>
-							<h2>Free html5 templates Made by <a href="http://freehtml5.co" target="_blank">FreeHTML5.co</a></h2>
+							<h1>Informações</h1>
 						</div>
 					</div>
 				</div>
@@ -122,127 +193,55 @@
 		</div>
 	</header>
 
-	<div id="fh5co-couple" class="fh5co-section-gray">
+	<section id="wedding-info" class="fh5co-section-gray">
 		<div class="container">
 			<div class="row">
 				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading animate-box">
-					<h2>Hello!</h2>
-					<h3>November 28th, 2016 New York, USA</h3>
-					<p>We invited you to celebrate our wedding</p>
+					<span>Eventos da noite</span>
+					<h2>Informações do nosso casamento</h2>
 				</div>
 			</div>
-			<div class="couple-wrap animate-box">
-				<div class="couple-half">
-					<div class="groom">
-						<img src="images/groom.jpg" alt="groom" class="img-responsive">
-					</div>
-					<div class="desc-groom">
-						<h3>Sthéfany</h3>
-						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove</p>
-					</div>
-				</div>
-				<p class="heart text-center"><i class="icon-heart2"></i></p>
-				<div class="couple-half">
-					<div class="bride">
-						<img src="images/bride.jpg" alt="groom" class="img-responsive">
-					</div>
-					<div class="desc-bride">
-						<h3>Fabiano</h3>
-						<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<div id="fh5co-services" class="fh5co-section-gray">
-		<div class="container">
-			
-			<div class="row animate-box">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>We Offer Services</h2>
-					<p>Dignissimos asperiores vitae velit veniam totam fuga molestias accusamus alias autem provident. Odit ab aliquam dolor eius.</p>
-				</div>
-			</div>
-
 			<div class="row">
-				<div class="col-md-6">
-					<div class="feature-left animate-box" data-animate-effect="fadeInLeft">
-						<span class="icon">
+				<div class="event-card text-center animate-box">
+						<h3>Traje: Esporte Fino</h3>
+						<img src="images/trajeespfino.png" alt="Ilustração de casal com traje esporte fino" class="dress-code-image">
+					</div>
+				<div class="col-md-8 col-md-offset-2">
+					<div class="event-card text-center animate-box">
+						<h3>Cerimônia Principal</h3>
+						<div class="event-col">
+							<i class="icon-clock"></i>
+							<span>20h</span>
+							<span>Início</span>
+						</div>
+						<div class="event-col">
 							<i class="icon-calendar"></i>
-						</span>
-						<div class="feature-copy">
-							<h3>We Organized Events</h3>
-							<p>Facilis ipsum reprehenderit nemo molestias. Aut cum mollitia reprehenderit. Eos cumque dicta adipisci architecto culpa amet.</p>
+							<span>17 de Abril</span>
+							<span>2027</span>
 						</div>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3746.342455129957!2d-44.89049032498194!3d-20.119755781311902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa0af758a09b58d%3A0xd3291b73cf1b338e!2sR.%20Iguatama%2C%20497%20-%20Bom%20Pastor%2C%20Divin%C3%B3polis%20-%20MG%2C%2035500-189!5e0!3m2!1spt-BR!2sbr!4v1798488540061!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+						<p>Santuário Nossa Senhora Aparecida<br>Rua Iguatama, 497 - Bom Pastor<br>Divinópolis - MG 35500-189</p>
 					</div>
 
-					<div class="feature-left animate-box" data-animate-effect="fadeInLeft">
-						<span class="icon">
-							<i class="icon-image"></i>
-						</span>
-						<div class="feature-copy">
-							<h3>Photoshoot</h3>
-							<p>Facilis ipsum reprehenderit nemo molestias. Aut cum mollitia reprehenderit. Eos cumque dicta adipisci architecto culpa amet.</p>
+					<div class="event-card text-center animate-box">
+						<h3>Festa de Casamento</h3>
+						<div class="event-col">
+							<i class="icon-clock"></i>
+							<span>21:30</span>
+							<span>Início</span>
 						</div>
+						<div class="event-col">
+							<i class="icon-calendar"></i>
+							<span>17 de Abril</span>
+							<span>2027</span>
+						</div>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3746.345190339936!2d-44.89041859745838!3d-20.119641592439706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa0a58da61c9193%3A0x14b8e52a536496ad!2sR.%20Rio%20de%20Janeiro%2C%202000%20-%20Ipiranga%2C%20Divin%C3%B3polis%20-%20MG%2C%2035502-024!5e0!3m2!1spt-BR!2sbr!4v1798488616342!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+						<p>Boulevard Hall<br>Rua Rio de Janeiro, 2000 - Ipiranga<br>Divinópolis - MG</p>
 					</div>
-
-					<div class="feature-left animate-box" data-animate-effect="fadeInLeft">
-						<span class="icon">
-							<i class="icon-video"></i>
-						</span>
-						<div class="feature-copy">
-							<h3>Video Editing</h3>
-							<p>Facilis ipsum reprehenderit nemo molestias. Aut cum mollitia reprehenderit. Eos cumque dicta adipisci architecto culpa amet.</p>
-						</div>
-					</div>
-
-				</div>
-
-				<div class="col-md-6 animate-box">
-					<div class="fh5co-video fh5co-bg" style="background-image: url(images/santuario.jpg); ">
-						<a  href="https://vimeo.com/channels/staffpicks/93951774" class="popup-vimeo"><i class="icon-video2"></i></a>
-						<div class="overlay"></div>
-					</div>
-				</div>
-			</div>
-
-			
-		</div>
-	</div>
-
-	<div id="fh5co-started" class="fh5co-bg" style="background-image:url(images/img_bg_4.jpg);">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row animate-box">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>Are You Attending?</h2>
-					<p>Please Fill-up the form to notify you that you're attending. Thanks.</p>
-				</div>
-			</div>
-			<div class="row animate-box">
-				<div class="col-md-10 col-md-offset-1">
-					<form class="form-inline">
-						<div class="col-md-4 col-sm-4">
-							<div class="form-group">
-								<label for="name" class="sr-only">Name</label>
-								<input type="name" class="form-control" id="name" placeholder="Name">
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-4">
-							<div class="form-group">
-								<label for="email" class="sr-only">Email</label>
-								<input type="email" class="form-control" id="email" placeholder="Email">
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-4">
-							<button type="submit" class="btn btn-default btn-block">I am Attending</button>
-						</div>
-					</form>
 				</div>
 			</div>
 		</div>
-	</div>
+	</section>
 
 	<footer id="fh5co-footer" role="contentinfo">
 		<div class="container">

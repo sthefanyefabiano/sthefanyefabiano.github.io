@@ -21,12 +21,13 @@
 <link rel="stylesheet" href="css/style.css">
 <script src="js/modernizr-2.6.2.min.js"></script>
 <style>
-:root{--wishlist-blue:#263b50;--wishlist-blue-dark:#1c2d3e;--wishlist-pink:#F14E95;--wishlist-bg:#f5f6f7;--wishlist-text:#59636d}
+:root{--wishlist-blue:#263b50;--wishlist-blue-dark:#1c2d3e;--wishlist-pink:#0B1B8C;--wishlist-bg:#f5f6f7;--wishlist-text:#59636d}
 body{background:var(--wishlist-bg)}
 #fh5co-header.wishlist-cover{height:350px;min-height:0;background-image:url('images/img_bg_1.jpg');}
 #fh5co-header.wishlist-cover .display-t,#fh5co-header.wishlist-cover .display-tc{height:350px}
 #fh5co-header.wishlist-cover h1{font-size:70px}
 #fh5co-header.wishlist-cover h2{font-size:20px}
+@media(min-width:601px){#fh5co-header.wishlist-cover{background-position:center 60%}}
 .wishlist-intro{padding:5em 0 2.5em}
 .wishlist-intro .fh5co-heading p{max-width:700px;margin:18px auto 0;line-height:1.8}
 .wishlist-controls{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:8px 0 28px}
@@ -43,7 +44,7 @@ body{background:var(--wishlist-bg)}
 .wishlist-card h3{font-family:'Work Sans',Arial,sans-serif;font-size:17px;font-weight:500;line-height:1.45;color:var(--wishlist-blue);margin:0 0 13px;min-height:48px}
 .wishlist-price{font-size:21px;font-weight:600;color:var(--wishlist-blue);margin:auto 0 17px}
 .wishlist-gift-btn{border:0;border-radius:3px;background:var(--wishlist-pink);color:#fff;padding:12px 18px;font-family:'Work Sans',Arial,sans-serif;font-weight:600;letter-spacing:.5px;text-transform:uppercase;font-size:12px;transition:background .2s}
-.wishlist-gift-btn:hover,.wishlist-gift-btn:focus{background:#d94383;color:#fff;outline:0}
+.wishlist-gift-btn:hover,.wishlist-gift-btn:focus{background:#0B1B8C;color:#fff;outline:0}
 .wishlist-empty{grid-column:1/-1;text-align:center;padding:45px 15px;color:#7d8790;background:#fff}
 .wishlist-error{display:none;margin:20px 0 35px;padding:20px;background:#fff4f4;border-left:3px solid #d9534f;color:#8a4545;line-height:1.7}
 .wishlist-footer-note{color:#9aa1a7;font-size:13px}
@@ -57,7 +58,7 @@ body{background:var(--wishlist-bg)}
 .wishlist-qr{display:block;width:230px;height:230px;object-fit:contain;margin:12px auto;background:#fff}
 .wishlist-pix-code{background:#f1f3f5;padding:13px;text-align:left;word-break:break-all;font-size:11px;line-height:1.6;color:#48535e;max-height:105px;overflow:auto}
 .wishlist-copy{width:100%;margin-top:12px;background:var(--wishlist-pink);border:0;color:white;padding:13px;border-radius:3px;font-weight:600;text-transform:uppercase;font-size:12px;letter-spacing:.5px}
-.wishlist-copy:hover{background:#d94383}
+.wishlist-copy:hover{background:#0B1B8C}
 .wishlist-payment-note{font-size:11px;color:#92999f;margin:13px 0 0}
 @media(max-width:991px){.wishlist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wishlist-photo{height:220px}}
 @media(max-width:600px){#fh5co-header.wishlist-cover,#fh5co-header.wishlist-cover .display-t,#fh5co-header.wishlist-cover .display-tc{height:280px}#fh5co-header.wishlist-cover h1{font-size:52px}.wishlist-intro{padding:3.5em 0 1.5em}.wishlist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:3em}.wishlist-photo{height:155px}.wishlist-card-body{padding:13px}.wishlist-card h3{font-size:14px;min-height:58px}.wishlist-price{font-size:17px}.wishlist-gift-btn{padding:10px 8px;font-size:10px}.wishlist-sort{flex:1 1 170px}.wishlist-modal-box{padding:26px 18px 20px}}
