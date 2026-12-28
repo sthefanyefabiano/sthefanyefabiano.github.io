@@ -12,16 +12,16 @@
 <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
 
 <!-- FONTES -->
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
 
 <style>
 
 :root {
-    --cream: #f8f4ef;
-    --rose: #b68b87;
-    --gold: #c7aa82;
-    --ink: #514943;
-    --green: #788477;
+    --cream: #ffffff;
+    --rose: #F14E95;
+    --gold: #F14E95;
+    --ink: #828282;
+    --green: #F14E95;
     --site-pink: #F14E95;
 }
 
@@ -39,7 +39,7 @@ body {
 }
 
 body {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: "Work Sans", Arial, sans-serif;
     background: var(--cream);
     color: var(--ink);
 }
@@ -72,10 +72,10 @@ body {
     inset: 0;
 
     background:
-        url("images/folhagens.jpg")
+        url("images/folhagens.webp")
         center center / cover no-repeat;
 
-    opacity: .09;
+    opacity: .30;
     pointer-events: none;
 }
 
@@ -128,8 +128,6 @@ body {
 .page {
     background: #fffdf9;
     overflow: hidden;
-
-    border: 1px solid #eee5dc;
 }
 
 .page-content {
@@ -151,11 +149,13 @@ body {
 
 .page-content h1,
 .page-content h2 {
-    font-weight: 300;
+    font-family: "Sacramento", Arial, serif;
+    font-weight: bold;
     line-height: 1.1;
 }
 
 .page-content h2 {
+    color: var(--rose);
     font-size: 38px;
     margin: 15px 0;
 }
@@ -166,7 +166,7 @@ body {
 }
 
 .script {
-    font-family: 'Great Vibes', cursive;
+    font-family: "Sacramento", Arial, serif;
     color: var(--rose);
     font-size: 42px;
 }
@@ -220,7 +220,7 @@ body {
 }
 
 .cover h1 {
-    font-family: 'Great Vibes', cursive;
+    font-family: "Sacramento", Arial, serif;
     font-size: 58px;
     font-weight: 400;
 }
@@ -264,7 +264,7 @@ body {
 }
 
 .photo-caption h2 {
-    font-family: 'Great Vibes', cursive;
+    font-family: "Sacramento", Arial, serif;
     font-size: 45px;
     font-weight: 400;
 }
