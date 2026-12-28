@@ -786,61 +786,90 @@ body {
 document.addEventListener("DOMContentLoaded", function () {
 
     const bookElement = document.getElementById("flipbook");
-    const isPortrait = window.innerWidth <= 600;
-    const pageWidth = isPortrait
-        ? window.innerWidth
-        : Math.ceil(window.innerWidth / 2);
-    const pageHeight = window.innerHeight;
-
-    const pageFlip = new St.PageFlip(
-        bookElement,
-        {
-            width: pageWidth,
-            height: pageHeight,
-
-            size: "fixed",
-
-            minWidth: 280,
-            maxWidth: 9999,
-
-            minHeight: 350,
-            maxHeight: 9999,
-
-            maxShadowOpacity: 0.45,
-
-            drawShadow: true,
-            flippingTime: 1000,
-
-            usePortrait: true,
-            showCover: false,
-
-            startPage: 0,
-
-            mobileScrollSupport: false,
-
-            clickEventForward: true,
-
-            useMouseEvents: true,
-
-            showPageCorners: true,
-
-            autoSize: true
-        }
-    );
+    const bookArea = document.querySelector(".book-area");
+    let pageFlip;
 
     const pages = Array.from(
         document.querySelectorAll(".page")
     );
 
-    const visiblePages = window.matchMedia(
-        "(max-width: 600px)"
-    ).matches
-        ? pages.filter(function (page) {
-            return !page.hasAttribute("aria-hidden");
-        })
-        : pages;
+    const counter = document.getElementById("counter");
 
-    pageFlip.loadFromHTML(visiblePages);
+    function updateCounter(index) {
+
+        if (index === 0) {
+            counter.textContent = "CAPA";
+        } else {
+            counter.textContent =
+                "PÁGINA " + (index + 1);
+        }
+
+    }
+
+    function createPageFlip() {
+        const visiblePages = window.matchMedia(
+            "(max-width: 600px)"
+        ).matches
+            ? pages.filter(function (page) {
+                return !page.hasAttribute("aria-hidden");
+            })
+            : pages;
+
+        if (pageFlip) {
+            pageFlip.destroy();
+            bookArea.appendChild(bookElement);
+            pages.forEach(function (page) {
+                bookElement.appendChild(page);
+            });
+        }
+
+        const isPortrait = window.innerWidth <= 600;
+        const pageWidth = isPortrait
+            ? window.innerWidth
+            : Math.ceil(window.innerWidth / 2);
+        const pageHeight = window.innerHeight;
+
+        pageFlip = new St.PageFlip(
+            bookElement,
+            {
+                width: pageWidth,
+                height: pageHeight,
+
+                size: "fixed",
+
+                minWidth: 280,
+                maxWidth: 9999,
+
+                minHeight: 350,
+                maxHeight: 9999,
+
+                maxShadowOpacity: 0.45,
+
+                drawShadow: true,
+                flippingTime: 1000,
+
+                usePortrait: true,
+                showCover: false,
+
+                startPage: 0,
+
+                mobileScrollSupport: false,
+
+                clickEventForward: true,
+
+                useMouseEvents: true,
+
+                showPageCorners: true,
+
+                autoSize: true
+            }
+        );
+
+        pageFlip.loadFromHTML(visiblePages);
+        pageFlip.on("flip", function (event) {
+            updateCounter(event.data);
+        });
+    }
 
     function updatePageLeft() {
         const block = bookElement.querySelector(
@@ -864,26 +893,17 @@ document.addEventListener("DOMContentLoaded", function () {
         );
     }
 
+    createPageFlip();
     updatePageLeft();
+    let resizeTimer = null;
+
     window.addEventListener("resize", function () {
-        window.setTimeout(updatePageLeft, 50);
-    });
-
-    const counter = document.getElementById("counter");
-
-    function updateCounter(index) {
-
-        if (index === 0) {
-            counter.textContent = "CAPA";
-        } else {
-            counter.textContent =
-                "PÁGINA " + (index + 1);
-        }
-
-    }
-
-    pageFlip.on("flip", function (event) {
-        updateCounter(event.data);
+        window.clearTimeout(resizeTimer);
+        resizeTimer = window.setTimeout(function () {
+            createPageFlip();
+            updatePageLeft();
+            updateCounter(0);
+        }, 100);
     });
 
     let mouseDragStart = null;
