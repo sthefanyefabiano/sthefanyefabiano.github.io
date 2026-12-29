@@ -130,9 +130,16 @@
 		width: 100%;
 		max-width: 100%;
 		height: 450px;
+		overflow: hidden;
 		border: 1px solid rgba(0, 0, 0, 0.25);
 		border-radius: 4px;
 		box-sizing: border-box;
+	}
+	#wedding-info .event-card .map-frame iframe {
+		display: block;
+		width: 100%;
+		height: 100%;
+		border: 0;
 	}
 	@media (max-width: 767px) {
 		#wedding-info .event-col {
@@ -140,12 +147,8 @@
 			float: none;
 		}
 		#wedding-info .event-card .map-frame {
-			height: 300px;
-		}
-	}
-	@media (max-width: 400px) {
-		#wedding-info .event-card .map-frame {
-			height: 240px;
+			height: auto;
+			aspect-ratio: 1 / 1;
 		}
 	}
 	#wedding-info .event-card::after {
@@ -231,7 +234,9 @@
 							<span>17 de Abril</span>
 							<span>2027</span>
 						</div>
-						<iframe class="map-frame" title="Mapa do Santuário Nossa Senhora Aparecida" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3746.3374871599353!2d-44.889929824981564!3d-20.11996318131139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa0af9e27a23309%3A0x2112121590d33397!2sSantu%C3%A1rio%20Nossa%20Senhora%20Aparecida!5e0!3m2!1spt-BR!2sbr!4v1798573936455!5m2!1spt-BR!2sbr" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+						<div class="map-frame">
+							<iframe title="Mapa do Santuário Nossa Senhora Aparecida" src="https://www.google.com/maps?q=Santu%C3%A1rio%20Nossa%20Senhora%20Aparecida%2C%20Divin%C3%B3polis%2C%20MG&output=embed" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+						</div>
 						<p>Santuário Nossa Senhora Aparecida<br>Rua Iguatama, 497 - Bom Pastor<br>Divinópolis - MG 35500-189</p>
 					</div>
 
@@ -247,7 +252,9 @@
 							<span>17 de Abril</span>
 							<span>2027</span>
 						</div>
-						<iframe class="map-frame" title="Mapa do Boulevard Hall Eventos" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3745.9153155839826!2d-44.906642624981615!3d-20.13758028129819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa0a58da65e0f8f%3A0xabf7ff91e3c13c4a!2sBoulevar%20Hall%20Eventos!5e0!3m2!1spt-BR!2sbr!4v1798573990538!5m2!1spt-BR!2sbr" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+						<div class="map-frame">
+							<iframe title="Mapa do Boulevard Hall Eventos" src="https://www.google.com/maps?q=Boulevard%20Hall%20Eventos%2C%20Divin%C3%B3polis%2C%20MG&output=embed" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+						</div>
 						<p>Boulevard Hall<br>Rua Rio de Janeiro, 2000 - Ipiranga<br>Divinópolis - MG</p>
 					</div>
 				</div>
