@@ -145,7 +145,7 @@
 		var owl = $('.owl-carousel-fullwidth');
 		owl.owlCarousel({
 			items: 1,
-			loop: true,
+			loop: owl.find('.item').length > 1,
 			margin: 0,
 			responsiveClass: true,
 			nav: false,

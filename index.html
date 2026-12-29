@@ -214,6 +214,7 @@
   }
 
   onValue(ref(database, "contatos"), function(snapshot) {
+    window.homenagensSdkLoaded = true;
     const messages = [];
     snapshot.forEach(function(childSnapshot) {
       const data = childSnapshot.val();
@@ -223,6 +224,7 @@
     });
     renderHomenagens(messages.reverse());
   }, function(error) {
+    window.homenagensSdkLoaded = true;
     console.error("Erro ao carregar homenagens:", error);
     carousel.innerHTML = `
       <div class="item">
@@ -257,6 +259,59 @@
       homenagemStatus.style.display = "block";
     });
   });
+</script>
+<script>
+  window.setTimeout(function() {
+    if (window.homenagensSdkLoaded) {
+      return;
+    }
+
+    var carousel = document.querySelector(".owl-carousel-fullwidth");
+    var escapeHtml = function(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    };
+
+    fetch("https://sthefanyefabiano-default-rtdb.firebaseio.com/contatos.json")
+      .then(function(response) {
+        if (!response.ok) {
+          throw new Error("Firebase read failed with status " + response.status);
+        }
+        return response.json();
+      })
+      .then(function(data) {
+        var messages = Object.keys(data || {}).map(function(key) {
+          return data[key];
+        }).filter(function(message) {
+          return message && message.nome_completo && message.mensagem;
+        }).reverse();
+
+        if (!messages.length) {
+          carousel.innerHTML = '<div class="item"><div class="testimony-slide active text-center"><blockquote><p>Seja a primeira pessoa a deixar uma homenagem!</p></blockquote></div></div>';
+          return;
+        }
+
+        carousel.innerHTML = messages.map(function(message) {
+          return '<div class="item"><div class="testimony-slide active text-center"><span>' +
+            escapeHtml(message.nome_completo) +
+            '</span><blockquote><p>"' +
+            escapeHtml(message.mensagem) +
+            '"</p></blockquote></div></div>';
+        }).join("");
+
+        if (window.jQuery && window.jQuery(carousel).data("owl.carousel")) {
+          window.jQuery(carousel).trigger("refresh.owl.carousel");
+        }
+      })
+      .catch(function(error) {
+        console.error("Erro no fallback ao carregar homenagens:", error);
+        carousel.innerHTML = '<div class="item"><div class="testimony-slide active text-center"><blockquote><p>Não foi possível carregar as homenagens agora.</p></blockquote></div></div>';
+      });
+  }, 3000);
 </script>
 <script>
   window.setTimeout(function() {
